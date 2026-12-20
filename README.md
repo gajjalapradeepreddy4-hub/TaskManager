@@ -217,11 +217,11 @@ headers: {
 
 ## Home Page
 
-<img width="1913" height="966" alt="Screenshot 2026-06-20 162134" src="https://github.com/user-attachments/assets/a77b06b8-067e-423f-bafa-9200fd56db1f" />
+<img width="1765" height="891" alt="image" src="https://github.com/user-attachments/assets/21de8434-53af-4cb5-90d9-c1ff44f05422" />
 
 ## Add Task Page
 
-<img width="1915" height="965" alt="Screenshot 2026-06-20 162154" src="https://github.com/user-attachments/assets/53073b56-79bb-413d-85ef-0544392eb98d" />
+<img width="1768" height="889" alt="image" src="https://github.com/user-attachments/assets/5d367482-d4f3-415f-9ec7-2edf5f2cb8e0" />
 
 ## Update Task Page
 
